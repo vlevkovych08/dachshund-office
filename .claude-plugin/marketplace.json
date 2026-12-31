@@ -1,0 +1,14 @@
+{
+ "name": "dachshund-office",
+ "description": "Claude Code agents as typing dachshunds",
+ "owner": {
+  "name": "vlevkovych08"
+ },
+ "plugins": [
+  {
+   "name": "dachshund-office",
+   "source": "./",
+   "description": "See who is working, and who needs you."
+  }
+ ]
+}
