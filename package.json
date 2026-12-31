@@ -1,0 +1,31 @@
+{
+  "name": "dachshund-office",
+  "version": "0.1.0",
+  "description": "A 3D office where your Claude Code agents are typing dachshunds",
+  "type": "module",
+  "bin": {
+    "dachshund-office": "cli.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vlevkovych08/dachshund-office.git"
+  },
+  "homepage": "https://github.com/vlevkovych08/dachshund-office",
+  "keywords": [
+    "claude-code",
+    "claude-code-plugin",
+    "subagents",
+    "visualizer",
+    "office",
+    "dachshund",
+    "threejs"
+  ],
+  "license": "MIT",
+  "author": "vlevkovych08"
+}
