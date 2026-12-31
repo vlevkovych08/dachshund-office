@@ -2,6 +2,8 @@
 
 Your Claude Code agents, as dachshunds typing in a tiny 3D office.
 
+**Just looking?** [Open the live demo](https://vlevkovych08.github.io/dachshund-office/). Nothing to install.
+
 ![A 3D office with eight neon rooms where dachshunds type at desks](preview.png)
 
 When several agents run at once, it is hard to tell who is busy and who has been waiting for you for ten minutes. Here you see it at a glance:
@@ -32,7 +34,6 @@ npx github:vlevkovych08/dachshund-office
 
 Go to http://localhost:4848 and work as usual.
 
-**Just looking?** Download `index.html` and open it in a browser. It plays a demo without installing anything.
 
 ## Privacy
 
